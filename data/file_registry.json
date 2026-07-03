@@ -1,0 +1,30 @@
+[
+  {
+    "file_id": "a740bac693ac43898a7335219b4f4a93",
+    "filename": "中华人民共和国宪法（2018年修正文本）_20180311.docx",
+    "chunk_count": 49,
+    "upload_time": "2026-06-19T17:27:19.685562",
+    "file_path": "E:\\LLM Project\\Multimodal RAG Knowledge Base\\data\\uploads\\a740bac693ac43898a7335219b4f4a93.docx"
+  },
+  {
+    "file_id": "85a0e6703b9a4511b493e8fb95ea02ed",
+    "filename": "中华人民共和国网络安全法_20251028.docx",
+    "chunk_count": 28,
+    "upload_time": "2026-06-19T17:29:50.380349",
+    "file_path": "E:\\LLM Project\\Multimodal RAG Knowledge Base\\data\\uploads\\85a0e6703b9a4511b493e8fb95ea02ed.docx"
+  },
+  {
+    "file_id": "bc2c9cc84103434f89b6fe73b77011be",
+    "filename": "中华人民共和国未成年人保护法_20240426.docx",
+    "chunk_count": 49,
+    "upload_time": "2026-06-19T17:39:14.674975",
+    "file_path": "E:\\LLM Project\\Multimodal RAG Knowledge Base\\data\\uploads\\bc2c9cc84103434f89b6fe73b77011be.docx"
+  },
+  {
+    "file_id": "65526e20aac649f48220b3cfdf0f10c2",
+    "filename": "七牛云路演面试准备指南.docx",
+    "chunk_count": 4,
+    "upload_time": "2026-06-19T17:46:42.895185",
+    "file_path": "E:\\LLM Project\\Multimodal RAG Knowledge Base\\data\\uploads\\65526e20aac649f48220b3cfdf0f10c2.docx"
+  }
+]

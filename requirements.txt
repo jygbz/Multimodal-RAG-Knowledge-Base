@@ -1,0 +1,52 @@
+# ============================================================
+# 多模态 RAG 知识库项目依赖
+# 安装：pip install -r requirements.txt
+# 注意：paddlepaddle 与 paddleocr 在 Windows 上需先安装 paddlepaddle
+# ============================================================
+
+# ---------- Web 服务 ----------
+FastAPI>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+pydantic>=2.6.0
+
+# ---------- 文件解析 ----------
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+
+# ---------- OCR ----------
+paddleocr>=2.7.0
+paddlepaddle>=2.6.0
+# 备选 OCR 方案（如 paddleocr 安装失败可启用）：
+# easyocr>=1.7.0
+
+# ---------- 文本 Embedding ----------
+sentence-transformers>=2.5.0
+transformers>=4.39.0
+torch>=2.2.0
+FlagEmbedding>=1.2.5  # bge 系列模型
+
+# ---------- 多模态 Embedding ----------
+open_clip_torch>=2.24.0
+Pillow>=10.2.0
+
+# ---------- 向量库 ----------
+chromadb>=0.4.24
+pymilvus>=2.4.0
+faiss-cpu>=1.8.0
+
+# ---------- 关键词库 ----------
+whoosh>=2.7.4
+elasticsearch>=8.13.0
+
+# ---------- 通用工具 ----------
+numpy>=1.26.0
+scikit-learn>=1.4.0
+python-dotenv>=1.0.0  # 加载 .env 环境变量配置
+
+# ---------- LLM 调用 ----------
+httpx>=0.27.0
+
+# ---------- 测试 ----------
+pytest>=8.0.0
